@@ -1,0 +1,42 @@
+.question-toggle {
+  min-width: 0;
+}
+
+.question-toggle > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.question-row > .difficulty-badge {
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.question-number.advanced,
+.difficulty-badge.advanced {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+.question-number.intermediate,
+.difficulty-badge.intermediate {
+  background: #f59e0b !important;
+  color: #ffffff !important;
+}
+
+.question-number.scenario,
+.difficulty-badge.scenario {
+  background: #7c3aed !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+  .question-row > .difficulty-badge {
+    align-self: center;
+  }
+
+  .question-toggle > span {
+    display: block;
+    white-space: normal;
+  }
+}

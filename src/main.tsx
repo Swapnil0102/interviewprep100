@@ -40,6 +40,7 @@ import "./styles.css";
 import "./roadmap.css";
 import "./editor.css";
 import "./home-logo.css";
+import "./question-ui.css";
 import "./polish.css";
 import "./logos.css";
 
@@ -1290,8 +1291,8 @@ function QuestionCard({
           aria-expanded={open}
         >
           <span>{question.question}</span>
-          <DifficultyBadge difficulty={question.difficulty} />
         </button>
+        <DifficultyBadge difficulty={question.difficulty} />
         <button
           className={`bookmark-button ${bookmarked ? "saved" : ""}`}
           onClick={onBookmark}
