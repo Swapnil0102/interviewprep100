@@ -1,0 +1,22 @@
+.home-hero-logo {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: 235px;
+  margin: 0 auto 20px;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .home-hero-logo {
+    max-width: 340px;
+    height: 220px;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-hero-logo {
+    height: 190px;
+    margin-bottom: 18px;
+  }
+}

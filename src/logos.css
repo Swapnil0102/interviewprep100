@@ -1,0 +1,21 @@
+.tech-logo {
+  display: block;
+  object-fit: contain;
+}
+.tech-logo-fallback {
+  display: inline-block;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Topic card icon slot centers the SVG cleanly */
+.topic-card .topic-icon { padding: 6px; }
+.topic-card .topic-icon img { width: 24px; height: 24px; }
+
+/* Topic hero visual: larger logo, no background tint bleed */
+.topic-visual img.tech-logo {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 4px;
+}
+.topic-visual .tech-logo-fallback { font-size: 72px; line-height: 1; }
